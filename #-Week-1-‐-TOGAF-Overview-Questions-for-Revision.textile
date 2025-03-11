@@ -6,6 +6,8 @@
 
 1. EN: Which of the following best describes TOGAF?
    VN: Điều nào sau đây mô tả đúng nhất về TOGAF? 
+
+
    A. An architecture modeling language 
       Ngôn ngữ mô hình hóa kiến trúc
    B. An architecture design toolset
